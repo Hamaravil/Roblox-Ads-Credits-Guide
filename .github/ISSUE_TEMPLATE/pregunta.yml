@@ -1,0 +1,19 @@
+name: Pregunta sobre Ads Credits
+description: Pregunta sobre la conversión, campañas o informes.
+title: "[Pregunta] "
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Tu pregunta
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Página oficial relacionada (si la tienes)
+      placeholder: https://create.roblox.com/docs/...
+  - type: markdown
+    attributes:
+      value: "No compartas contraseñas, cookies, códigos de verificación, tokens ni información privada de tu cuenta."
